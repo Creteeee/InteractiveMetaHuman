@@ -1,0 +1,56 @@
+# ===================== UE 核心缓存（全部忽略，严禁提交） =====================
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+Build/
+Platforms/
+
+# VS C++ 编译工程文件
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sdf
+*.pdb
+*.obj
+
+# UE 日志、崩溃文件
+*.log
+*.opensource
+CrashReportClient/
+SavedLogs/
+
+# 临时导出、备份文件
+*.bak
+*.tmp
+*.temp
+Export/
+Backup/
+
+# ===================== Python 图像识别脚本缓存（你的Scripts_Python） =====================
+Scripts_Python/venv/
+Scripts_Python/__pycache__/
+Scripts_Python/*.pyc
+Scripts_Python/*.pkl
+Scripts_Python/*.h5
+Scripts_Python/*.onnx
+Scripts_Python/*.pt
+Scripts_Python/*.pth
+Scripts_Python/logs/
+Scripts_Python/temp_frames/
+Scripts_Python/tmp_capture/
+Scripts_Python/local_runtime_config.json
+# 超大数据集、权重文件不上传Git，放校内云盘
+Scripts_Python/dataset_big/
+Scripts_Python/model_weights/
+
+# ===================== 系统、编辑器隐藏垃圾文件 =====================
+# Windows
+Thumbs.db
+.DS_Store
+# Mac
+._*
+# 编辑器临时文件
+*.swp
+*.swo

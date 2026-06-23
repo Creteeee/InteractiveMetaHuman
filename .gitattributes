@@ -1,3 +1,5 @@
+# ========== UE 二进制资源统一 LFS 托管 ==========
+# 场景、模型交换格式
 *.uasset filter=lfs diff=lfs merge=lfs -text
 *.umap filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
@@ -5,9 +7,9 @@
 *.glb filter=lfs diff=lfs merge=lfs -text
 *.abc filter=lfs diff=lfs merge=lfs -text
 *.usd filter=lfs diff=lfs merge=lfs -text
-*.usdagit filter=lfs diff=lfs merge=lfs -text
-lfs filter=lfs diff=lfs merge=lfs -text
-track filter=lfs diff=lfs merge=lfs -text
+*.usda filter=lfs diff=lfs merge=lfs -text
+
+# 全部图像贴图格式
 *.png filter=lfs diff=lfs merge=lfs -text
 *.tga filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
@@ -16,27 +18,67 @@ track filter=lfs diff=lfs merge=lfs -text
 *.exr filter=lfs diff=lfs merge=lfs -text
 *.hdr filter=lfs diff=lfs merge=lfs -text
 *.psd filter=lfs diff=lfs merge=lfs -text
+*.ico filter=lfs diff=lfs merge=lfs -text
+*.svg filter=lfs diff=lfs merge=lfs -text
+*.cube filter=lfs diff=lfs merge=lfs -text
+*.texture2darray filter=lfs diff=lfs merge=lfs -text
+*.rendertexture filter=lfs diff=lfs merge=lfs -text
+
+# 音频
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.ogg filter=lfs diff=lfs merge=lfs -text
-*.usda filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+
+# MetaHuman 动画、骨骼、人形网格
 *.anim filter=lfs diff=lfs merge=lfs -text
 *.animsample filter=lfs diff=lfs merge=lfs -text
 *.animsequence filter=lfs diff=lfs merge=lfs -text
 *.animblueprint filter=lfs diff=lfs merge=lfs -text
 *.skeleton filter=lfs diff=lfs merge=lfs -text
 *.skelmesh filter=lfs diff=lfs merge=lfs -text
+*.cameraanim filter=lfs diff=lfs merge=lfs -text
+*.mocap filter=lfs diff=lfs merge=lfs -text
+
+# 材质、物理、布料、粒子特效
 *.material filter=lfs diff=lfs merge=lfs -text
 *.mi filter=lfs diff=lfs merge=lfs -text
 *.physmat filter=lfs diff=lfs merge=lfs -text
+*.physicsasset filter=lfs diff=lfs merge=lfs -text
+*.cloth filter=lfs diff=lfs merge=lfs -text
+*.destructible filter=lfs diff=lfs merge=lfs -text
 *.niagara filter=lfs diff=lfs merge=lfs -text
 *.particle filter=lfs diff=lfs merge=lfs -text
 *.lightmass filter=lfs diff=lfs merge=lfs -text
+
+# 地形、环境光照
 *.landscape filter=lfs diff=lfs merge=lfs -text
 *.layerinfo filter=lfs diff=lfs merge=lfs -text
+*.volumetricfog filter=lfs diff=lfs merge=lfs -text
+*.skyatmosphere filter=lfs diff=lfs merge=lfs -text
+*.gizmo filter=lfs diff=lfs merge=lfs -text
+
+# 实验视频素材
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mov filter=lfs diff=lfs merge=lfs -text
 *.avi filter=lfs diff=lfs merge=lfs -text
+
+# 字体文件
 *.ufont filter=lfs diff=lfs merge=lfs -text
 *.ttf filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
+
+# ========== 纯文本文件，走原生Git不进LFS ==========
+*.py text
+*.cpp text
+*.h text
+*.cs text
+*.uproject text
+*.uplugin text
+*.ini text
+*.json text
+*.csv text
+*.txt text
+*.md text
+*.yaml text
+*.yml text
