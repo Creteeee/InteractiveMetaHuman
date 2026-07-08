@@ -68,6 +68,10 @@
 *.ttf filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
 
+# ========== Visual Studio / IDE 缓存（不进 LFS，应在 .gitignore 中忽略） ==========
+# .vs/ 目录下的 Browse.VC.db、Solution.VC.db、*.ipch 等为 VS 本地 IntelliSense 缓存，
+# 体积大、每台机器不同、会自动重建，禁止提交，也不应使用 Git LFS。
+
 # ========== 纯文本文件，走原生Git不进LFS ==========
 *.py text
 *.cpp text

@@ -6,6 +6,11 @@ Binaries/
 Build/
 Platforms/
 
+# Visual Studio IDE 本地缓存（机器专属，自动生成，禁止提交）
+.vs/
+*.VC.db
+*.ipch
+
 # VS C++ 编译工程文件
 *.sln
 *.vcxproj
@@ -51,6 +56,8 @@ Thumbs.db
 .DS_Store
 # Mac
 ._*
+# JetBrains Rider / IntelliJ
+.idea/
 # 编辑器临时文件
 *.swp
 *.swo
