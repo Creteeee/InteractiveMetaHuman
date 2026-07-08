@@ -10,6 +10,6 @@ public class MetaHumanEditorTarget : TargetRules
 		Type = TargetType.Editor;
 		DefaultBuildSettings = BuildSettingsVersion.V6;
 
-		ExtraModuleNames.AddRange( new string[] { "MetaHuman" } );
+		ExtraModuleNames.AddRange( new string[] { "InteractiveMetaHuman" } );
 	}
 }

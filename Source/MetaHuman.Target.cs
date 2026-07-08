@@ -10,6 +10,6 @@ public class MetaHumanTarget : TargetRules
 		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.V6;
 
-		ExtraModuleNames.AddRange( new string[] { "MetaHuman" } );
+		ExtraModuleNames.AddRange( new string[] { "InteractiveMetaHuman" } );
 	}
 }
